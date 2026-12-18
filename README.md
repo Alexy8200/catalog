@@ -1,4 +1,4 @@
-# The Archive Atlas
+# The Catalog
 
 Alex Yalen · [About me](writing/ay-one-page.md)
 
