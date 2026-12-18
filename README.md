@@ -6,6 +6,7 @@ Alex Yalen · [About me](writing/ay-one-page.md)
 
 - [Applied AI in Structured Analysis](writing/applied-ai-in-structured-analysis.md) — Using language models to generate alternative hypotheses.
 - [Uncertainty and Invalidity](writing/uncertainty-and-invalidity.md) — What happens when AI interprets polygraph results?
+- [What Should NVIDIA Do?](writing/NVIDIA_Global Strat.md) — Should NVIDIA sell chips into the Chinese market?
 
 ## Essays and case studies
 
