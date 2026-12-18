@@ -1,4 +1,4 @@
-# THREE THINGS I READ THIS SUMMER
+# Three Things I Read This Summer
 
 I spent this summer on a self-guided journey as I continue my pivot into intelligence analysis. The following titles not only taught me something, they reminded me how much of reading is actually discovery and how *fun* it is to find unexpected things in odd places. In some way, each of these works challenged my understanding of technology, humans and AI, and I thought I would share my reading list with my network.
 
