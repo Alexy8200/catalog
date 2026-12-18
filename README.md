@@ -12,6 +12,7 @@ Alex Yalen · [About me](writing/ay-one-page.md)
 
 - [Three Things I Read This Summer](writing/three-things-i-read-this-summer.md)
 - [Negotiating Fantasy Baseball Trades](writing/negotiations-final-paper-ay.md) — Two deals from the 2026 season.
+- [Shaping The Impression](writing/Shaping-the-Impression.md) — Trying to understand where a leak might have come from and why
 
 ## Presentations
 
