@@ -1,4 +1,4 @@
-**Memo 4. What should NVIDIA do and why in this situation?**
+## Memo 4. What should NVIDIA do and why in this situation? ##
 
 To survive the great power rivalry between China and the United States, NVIDIA needs to do three things. First, the company needs to plan for a future without China. In the short term, the firm should sell China-compliant chips, in accordance with U.S. law. This would allow NVIDIA to preserve revenue and customer relationships where possible without assuming that access to the Chinese market will continue indefinitely. Second, NVIDIA should not be tempted by cloud computing as a hedge. Third, NVIDIA needs an American semiconductor coalition that speaks with as close to one voice as possible. If the export controls can’t be undone, they should at least be stabilized so firms can plan around what they can and can’t sell. NVIDIA seems like a natural champion of that cause.
 
